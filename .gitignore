@@ -221,3 +221,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Stroke Classification Project
+
+# Local Jupyter files
+.ipython/
+
+# Local editor settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Saved machine learning models
+models/
+*.joblib
+*.pkl
+
+# Operating system files
+.DS_Store
+Thumbs.db
