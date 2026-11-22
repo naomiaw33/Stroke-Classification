@@ -244,3 +244,7 @@ models/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+
+# Dataset - not redistributed due to licensing restrictions
+data/
