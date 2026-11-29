@@ -61,10 +61,10 @@ Future work should prioritize a dataset with verifiable provenance, training-onl
 
 |File or directory|Description|
 |-|-|
-|`01\_data\_exploration.ipynb`|Exploratory data analysis and feature selection rationale|
-|`02\_data\_preprocessing.ipynb`|Data splitting and preprocessing configurations|
-|`03\_model\_training.ipynb`|Model training, comparison, and selection|
-|`04\_model\_evaluation.ipynb`|Test evaluation, error analysis, and conclusions|
+|`01_data_exploration.ipynb`|Exploratory data analysis and feature selection rationale|
+|`02_data_preprocessing.ipynb`|Data splitting and preprocessing configurations|
+|`03_model_training.ipynb`|Model training, comparison, and selection|
+|`04_model_evaluation.ipynb`|Test evaluation, error analysis, and conclusions|
 |`scripts/`|Standalone Python versions of the four computational stages|
 |`main.py`|Single entry point for the complete experiment|
 |`requirements.txt`|Required Python package versions|
