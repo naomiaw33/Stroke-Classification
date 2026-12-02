@@ -2,7 +2,7 @@
 
 AI SCI 290A - Project 2 | UC Irvine | Fall 2026
 
-**Presentation video:** [Watch the project presentation on YouTube](https://www.youtube.com/watch?v=1t6dvqdZooM)
+**Presentation video:** [Watch on YouTube](https://www.youtube.com/watch?v=1t6dvqdZooM)
 
 ## Project Overview
 
@@ -12,7 +12,7 @@ This project compares machine learning models of different complexity for classi
 
 The [Stroke Prediction Dataset (Kaggle)](https://www.kaggle.com/datasets/fedesoriano/stroke-prediction-dataset) contains 5,110 observations, including 249 with a recorded stroke (4.87%). The target variable is `stroke` (0 = no stroke, 1 = stroke). After removing the observation ID, 10 predictors remain, including age, average glucose level, BMI, hypertension, and heart disease. BMI contains 201 missing values.
 
-**Dataset reliability:** During the final evaluation stage, I became aware of a 2026 study that identified serious concerns regarding the provenance and reliability of this dataset, including insufficient documentation and irregularities in the data. Its authenticity could not be verified. Therefore, this project is intended solely as an educational comparison of machine learning methods. The results should not be interpreted as reliable clinical findings or used to estimate future stroke risk.
+**Dataset reliability:** During the final evaluation stage, I became aware of a 2026 study that identified serious concerns regarding the provenance (data history/lineage) and reliability of this dataset, including insufficient documentation and irregularities in the data. Its authenticity could not be verified. Therefore, this project is intended solely as an educational comparison of machine learning methods. The results should not be interpreted as reliable clinical findings or used to estimate future stroke risk.
 
 Source: [Evidence of unreliable data and poor data provenance in clinical prediction model research and clinical practice (2026), BMC Medicine](https://doi.org/10.1186/s12916-026-04981-y).
 
